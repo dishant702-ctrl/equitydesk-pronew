@@ -1,219 +1,224 @@
 {
-  "updated_ist": "02 Dec 2026 02:13 IST",
+  "updated_ist": "03 Dec 2026 07:24 IST",
   "news": [
     {
-      "title": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
+      "title": "Soframycin maker Encube Ethicals hits the market: is its US generics boom worth the price?",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/ipo/soframycin-maker-encube-ethicals-hits-the-market-is-its-us-generics-boom-worth-the-price-11796204421423.html",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "Strong margins and US scale power the  \u20b92,830-crore IPO, but rising US reliance, negative operating cash flow, and a steep valuation test the pitch.",
+      "tags": [
+        "RELIANCE",
+        "ITC"
+      ],
+      "is_portfolio": true
+    },
+    {
+      "title": "Bitcoin Struggles at $60,000 as Risk Rebound Bypasses Crypto",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/bitcoin-struggles-at-60-000-as-risk-rebound-bypasses-crypto-11796249307093.html",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "Bitcoin struggled to hold above $60,000 on Wednesday, missing out on this week\u2019s gains in stocks as crypto traders braced for further losses well into next year.",
+      "tags": [
+        "ITC"
+      ],
+      "is_portfolio": true
+    },
+    {
+      "title": "Global Market Today: Asian stocks post modest gains, oil advances",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Indian markets begin December cautiously ahead of the RBI policy decision. Market experts recommend four stocks\u2014Signature Global, Castrol India, GE Shipping and Piramal Pharma\u2014citing improving technic",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "The rotation out of tech shares left the Nasdaq 100 Index 0.6% lower on Wednesday, while the S&amp;P 500 was little changed. Caution persisted in early Asian trading as US equity-index futures decline",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+      "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Singapore Airlines has approved a significant capital injection into Air India to maintain its stake in the airline. This capital infusion aims to support Air India's efforts in raising up to 300 bill",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "Answering questions from legislators in Washington, the Nvidia co-founder said \"he had seen reports that chip smuggling had occurred, and that he did not deny it,\" according to a readout from the Hous",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "S&amp;P 500, Nasdaq rise as AI stocks extend rebound, kicking off December higher",
+      "title": "Why Warren Buffett largely stayed away from India's booming economy",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "In a surprising turn, US stocks showcased their resilience as AI stocks regained confidence following last month's major selloff. The Dow Jones, S&amp;P 500, and Nasdaq Composite celebrated gains, mar",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "Warren Buffet's relationship with India's economy was largely limited throughout his career to limited investments and one visit. He made a notable $300 million investment in Paytm, which eventually i",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
+      "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "The Securities and Exchange Board of India has introduced new technology governance regulations for subsidiaries of market infrastructure institutions, effective April 1, 2027. This initiative is desi",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Nasdaq jumps over 1% as AI stocks help Wall Street recoup more losses: Stock Market Live Updates",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-tesla-nvidia-anthropic-amazon-amd-broadcom-fed-rate-hike-treasury-yield-news-1-december-2026/liveblog/136333379.cms",
-      "date": "Tue, 01 Dec 2026",
-      "desc": " ",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/transparent-margin-models-crucial-for-market-participants-to-plan-liquidity-sebi-chairman/articleshow/136333050.cms",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Greater transparency and predictability of margin models help market participants plan their liquidity requirements better, said Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pand",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Varun Beverages Ltd has successfully resolved its case with the Securities and Exchange Board of India regarding disclosure matters. The firm agreed to a settlement of Rs 21.94 lakh in light of allega",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/foreign-inflows-to-india-stocks-should-stretch-into-2027-blackrock-investment-institute-says/articleshow/136332808.cms",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "BlackRock Investment Institute expects the recent return of foreign investors to Indian equities to continue into 2027, as resilient growth in Asia's third-largest economy provides a diversification o",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Tata group stocks rally as Tata Sons board gives nod to listing plan",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/tata-group-stocks-rally-as-tata-sons-board-gives-nod-to-listing-plan-126120200023_1.html",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
       "date": "Wed, 02 Dec 2026",
-      "desc": "Some Tata group firms also hold a small stake in Tata Sons, according to the latter's annual returns for 2025-26",
+      "desc": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after ",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "MTAR Technologies zooms 20%; Travelstack Tech IPO priced at \u20b9166-175/share",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/mtar-technologies-zooms-20-travelstack-tech-ipo-priced-at-166-175-share-126120101417_1.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Santosh Kumar Shukla on Tuesday took charge as executive director of the Sebi in Mumbai",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/equities-find-traction-in-cash-mkt-nov-s-avg-daily-turnover-at-5-mth-high-126120101384_1.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Derivatives activity was muted due to regulatory changes, uncertain market direction",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "BlackRock sees India growth easing to 7% in 2027 as policy buffers fade",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/blackrock-sees-india-growth-easing-to-7-in-2027-as-policy-buffers-fade-126120101137_1.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "BlackRock expects India's economic growth to moderate as policy buffers fade and inflation rises, but remains optimistic about the long-term prospects of Indian equities",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "FPIs remain net buyers on every trading day in November, invest \u20b91.62 trn",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/fpis-remain-net-buyers-on-every-trading-day-in-november-invest-1-62-trn-126120101070_1.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Foreign portfolio investors remained net buyers on every trading day in November, marking only the seventh such month since 1999, with inflows hitting a record \u20b91.62 trillion",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "GIFT City retail fund investments, investor base nearly doubled in Q2",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/gift-city-retail-fund-investments-investor-base-nearly-double-in-q2-fy27-126120101066_1.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Growing appetite for global exposure drove retail fund activity in GIFT City, with cumulative investments rising to $173.08 million and the investor base reaching 16,243 in Q2",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Sebi chief flags risks of financial firms relying on common tech providers",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/sebi-chief-flags-risks-of-financial-firms-relying-on-common-tech-providers-126120101024_1.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Sebi Chairman Tuhin Kanta Pandey warned that disruption at a single technology provider could affect multiple financial institutions across markets and jurisdictions",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/m-m-shares-tank-4-turn-top-sensex-loser-after-nov-auto-sales-disappoint-126120100652_1.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Following the sales data, M&M shares hit the day's low of \u20b93,352 on the BSE, down 4.20 per cent.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Gold declines as firm dollar weighs; US jobs data in focus",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/gold-declines-as-firm-dollar-weighs-us-jobs-data-in-focus-11796153867612.html",
+      "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
       "date": "Wed, 02 Dec 2026",
-      "desc": "GLOBAL-PRECIOUS:Gold declines as firm dollar weighs; US jobs data in focus",
+      "desc": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India\u2019s anti-money laundering laws. The company reportedl",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Apollo\u2019s Grewal Cautions Credit Investors on AI Concentration",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/apollos-grewal-cautions-credit-investors-on-ai-concentration-11796152811210.html",
+      "title": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
       "date": "Wed, 02 Dec 2026",
-      "desc": "Balancing AI exposure across portfolios and strategies is going to be paramount for credit investors as artificial intelligence-related spending continues to climb, according to Apollo Global Manageme",
+      "desc": "On Wednesday, the government approved urban infrastructure projects exceeding Rs 6,100 crore across six states, including Tamil Nadu and Andhra Pradesh. These projects encompass various urban initiati",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Canadian dollar steadies against US counterpart as oil prices jump",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/canadian-dollar-steadies-against-us-counterpart-as-oil-prices-jump-11796152698668.html",
+      "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms",
       "date": "Wed, 02 Dec 2026",
-      "desc": "CANADA-FOREX/:CANADA FX DEBT-Canadian dollar steadies against US counterpart as oil prices jump",
+      "desc": "Indian markets declined amid profit booking, rising crude prices, rupee weakness and global uncertainty. Amid volatility, market expert Sachin Gupta recommends three stocks\u2014Ipca Laboratories, Trent an",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Nvidia stock jumps 4% today after 22% crash in a month | What's driving the IT stock? Check share returns",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Nvidia stock opened at $157.04 on NASDAQ today, as compared to previous close of $152.55 on Monday and touched an intraday high of $159.98 on December 1.",
+      "title": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
+      "date": "Wed, 02 Dec 2026",
+      "desc": "Union Minister Tokhan Sahu urged real estate firms to prioritize affordable housing and rental initiatives while stressing the need for consumer-driven construction methods. He warned against misalloc",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Block Deal: Why Lenskart shares will remain in focus on Wednesday, December 2? Check details, stock returns",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/block-deal-why-lenskart-shares-will-remain-in-focus-on-wednesday-december-2-check-details-stock-returns-11796135375462.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Block deal: Lenskart shares declined 5.65% during Tuesday's trading session, closing at  \u20b9728.50 apiece on the NSE.",
+      "title": "Buffett amassed billions with a simple strategy: Do your homework",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/buffett-amassed-billions-with-a-simple-strategy-do-your-homework-126120201477_1.html",
+      "date": "Wed, 02 Dec 2026",
+      "desc": "Buffett gave away at least $66 bn worth of stock and left plans for his children to donate to charity his remaining stock in Berkshire Hathaway",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Lenskart, Paytm, Meesho set for $593 million block deals as investors cash in",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/lenskart-paytm-meesho-set-to-see-block-deals-worth-593-mn-as-investors-cashin-11796133273453.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "SoftBank affiliates are selling stakes worth $352 million in Meesho and Lenskart, while a Vijay Shekhar Sharma-linked entity is planning a $241 million stake sale in Paytm parent One 97 Communications",
+      "title": "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html",
+      "date": "Wed, 02 Dec 2026",
+      "desc": "Sensex falls 1.01% and Nifty 50 drops 0.86% as IT, banking and heavyweight stocks lead broad-based selling ahead of the RBI policy decision.",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Grasim and Aditya Birla Capital shares in focus on Wednesday after  \u20b9799 crore block deal | Check details, stock returns",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/grasim-and-aditya-birla-capital-shares-in-focus-on-wednesday-after-799-crore-block-deal-check-details-stock-returns-11796132640001.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "Grasim-Aditya Birla Capital block deal: Grasim Industries, the Aditya Birla Group's cement-making arm, has acquired an additional 1.94 crore shares of its listed subsidiary, Aditya Birla Capital, for ",
+      "title": "BSE gets Sebi's approval to launch derivatives on MSCI India index",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/bse-gets-sebi-s-approval-to-launch-derivatives-on-msci-india-index-126120201363_1.html",
+      "date": "Wed, 02 Dec 2026",
+      "desc": "The exchange plans to introduce cash-settled monthly futures and options contracts on the index, which comprises 165 stocks and represents about 85 per cent of India's equity universe.",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Nifty's expiry-day swings deliver sixfold gains to put buyers",
+      "title": "Sebi flags risks of unregulated foreign securities after account breaches",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/sebi-flags-risks-of-unregulated-foreign-securities-after-account-breaches-126120201234_1.html",
+      "date": "Wed, 02 Dec 2026",
+      "desc": "The regulator said investors holding overseas securities may not have access to its grievance redressal mechanisms or investor protection benefits in case of disputes",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Divi's Labs gains 2%, hits record high; Laurus Labs, Sai Life also shine",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/divi-s-labs-gains-2-hits-record-high-laurus-labs-sai-life-also-shine-126120200579_1.html",
+      "date": "Wed, 02 Dec 2026",
+      "desc": "In the past month, the stock price of Divi's Labs (up 25%) and Sai Life (up 22%) outperformed the market, while Laurus Labs (up 9%) moved in tandem with the BSE Sensex.",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Multibagger stock: Why are Aether Industries shares up 5% in trade?",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/multibagger-stock-why-are-aether-industries-shares-up-5-in-trade-126120200556_1.html",
+      "date": "Wed, 02 Dec 2026",
+      "desc": "Aether Industries share price: Today's move marked the stock's sixth consecutive session of gains. The counter has surged as much as 20 per cent during the period.",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Crude-sensitive stocks fall as oil tops $96; BPCL, HPCL top laggards",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/crude-sensitive-stocks-fall-as-oil-tops-96-bpcl-hpcl-top-laggards-126120200525_1.html",
+      "date": "Wed, 02 Dec 2026",
+      "desc": "Brent crude, the global oil benchmark, was trading above $95 per barrel despite a dip on Tuesday. It was up 1.45 per cent at $96.16,",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "DEE Development up 5% amid selloff as Equirus initiates coverage with LONG",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/dee-development-up-5-amid-selloff-as-equirus-initiates-coverage-with-long-126120200499_1.html",
+      "date": "Wed, 02 Dec 2026",
+      "desc": "Equirus initiated coverage on DEE Development stock with a LONG rating and a March 2028 target of \u20b9630, signalling 31 per cent upside from last close.",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Falling metal prices can squeeze cable &amp; wire company margins in near term",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/niftys-expiry-day-swings-deliver-sixfold-gains-to-put-buyers-11796129567094.html",
-      "date": "Tue, 01 Dec 2026",
-      "desc": "The Nifty 50 plunged 2.98% to 25,370.45 shortly after the CAS began at 3:20pm, but recovered much of its losses to close at 25,893.25.",
+      "link": "https://www.livemint.com/market/stock-market-news/falling-metal-prices-squeeze-cable-wire-margins-near-term-11796189038852.html",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "After buying copper and aluminium at peak prices, selling finished cables as the metal rates soften creates an inventory squeeze, even though lower input costs and channel restocking offer relief late",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-outlook-today-3-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796258349910.html",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "Indian markets are expected to open higher on Thursday, supported by positive global cues and a premium in Gift Nifty, after the Sensex and Nifty 50 fell for a second session. Investors remain cautiou",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Indian stocks look expensive as Buffett indicator rises to 134%, but global markets are pricier",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/warren-buffett-indicator-india-stock-market-11796213949558.html",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "India\u2019s Buffett indicator sits far above its long-term median. Experts advise selectivity, arguing that structural shifts and corporate earnings hold the key.",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Stock recommendations for 3 December from MarketSmith India",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-3-december-from-marketsmith-india-11796230150722.html",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "MarketSmith India reveals its top stock recommendations for today, 3 December. Get expert insights into the best-performing stocks to guide your investment decisions.",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Drug Rehab Chain Eyes Muni Market for $616 Million Deal",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/drug-rehab-chain-eyes-muni-market-for-616-million-deal-11796256232293.html",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "The board of the California Infrastructure and Economic Development Bank voted Wednesday to issue up to roughly $616 million in municipal bonds for a nonprofit organization to buy a chain of substance",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Warren Buffett Invested Little in India, But Inspired Many",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/warren-buffett-invested-little-in-india-but-inspired-many-11796247995396.html",
+      "date": "Thu, 03 Dec 2026",
+      "desc": "Warren Buffett had little investment exposure to India, either personally or through his holding company, Berkshire Hathaway. But his philosophy had an outsized influence on a generation of Indian inv",
       "tags": [],
       "is_portfolio": false
     }
