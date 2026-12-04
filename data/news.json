@@ -1,187 +1,151 @@
 {
-  "updated_ist": "04 Dec 2026 09:33 IST",
+  "updated_ist": "04 Dec 2026 19:23 IST",
   "news": [
     {
-      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
-      "source": "Moneycontrol",
-      "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
-      "date": "Tue, 23 Apr 2024",
-      "desc": " Grasim Industries, Bharti Airtel, Nestle India, Maruti Suzuki and HCL Technologies were the biggest Nifty gainers, while losers included Sun Pharma, BPCL, Reliance Industries, MM and Hindalco Industr",
-      "tags": [
-        "RELIANCE"
-      ],
-      "is_portfolio": true
-    },
-    {
-      "title": "Crypto crisis deepens as Bitcoin fails to offer refuge, demand for AI stocks as risk asset continues",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/cryptocurrency/crypto-crisis-depends-as-bitcoin-fails-to-offer-refuge-demand-for-ai-stocks-as-risk-asset-continues-11796345373191.html",
+      "title": "Bitcoin tests $50,000: What's behind the crash, who is gaining and the road ahead",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bitcoin-tests-50000-whats-behind-the-crash-who-is-gaining-and-the-road-ahead/slideshow/136453913.cms",
       "date": "Fri, 04 Dec 2026",
-      "desc": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. The AI revolution has supplanted crypto as the defin",
+      "desc": "Bitcoin plunged towards $50,000 amid growing concerns over quantum computing threats to cryptocurrency encryption. Heavy liquidations, ETF outflows and macroeconomic uncertainty intensified the sellof",
       "tags": [
         "ITC"
       ],
       "is_portfolio": true
     },
     {
-      "title": "Brainbees Solutions among 5 stocks showing RSI Trending Up",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-5-stocks-showing-rsi-trending-up/slideshow/136439515.cms",
+      "title": "Crypto market cap slips below $2 trillion mark, Bitcoin sinks over 10% to $50,000 level \u2014 What investors need to know",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/cryptocurrency/crypto-market-cap-slips-below-2-trillion-mark-bitcoin-sinks-over-10-pc-50000-level-investors-know-impact-ai-tech-stocks-11796356279506.html",
       "date": "Fri, 04 Dec 2026",
-      "desc": "Five Nifty 500 stocks gained over 4% and featured in StockEdge's RSI Trending Up scan for December 4. Netweb Technologies, Brainbees Solutions, Firstsource Solutions, Godawari Power &amp; Ispat and Tr",
-      "tags": [],
-      "is_portfolio": false
+      "desc": "Bitcoin plunged to a two-year low after a US government warning over digital security, making the cryptocurrency an early gauge of Wall Street\u2019s anxiety that AI advances could undermine the technology",
+      "tags": [
+        "ITC"
+      ],
+      "is_portfolio": true
     },
     {
-      "title": "India\u2019s growth-stock trade roars back after a bruising 2025",
+      "title": "Nasdaq futures fall as OpenAI report revives AI concerns: Stock Market Live Updates",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-growth-stock-trade-roars-back-after-a-bruising-2025/articleshow/136438958.cms",
-      "date": "Fri, 04 Dec 2026",
-      "desc": "India\u2019s growth-stock strategy has bounced back in 2026 after a difficult 2025, with a long-short portfolio of high-growth stocks returning 12%. Strong earnings from consumer internet companies have dr",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "HDFC Life among 4 stocks closing below 200-DMA",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-life-among-4-stocks-closing-below-200-dma/slideshow/136438834.cms",
-      "date": "Fri, 04 Dec 2026",
-      "desc": "Four Nifty500 stocks closed below their respective 200-day moving averages (DMA) on December 3, according to StockEdge\u2019s technical scan. Trading below the 200-DMA is generally considered a bearish sig",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "KKR-backed InCred Holdings sets IPO price band, eyes $1 billion valuation",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms",
-      "date": "Fri, 04 Dec 2026",
-      "desc": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December ",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms",
-      "date": "Fri, 04 Dec 2026",
-      "desc": "The dollar has surged to a 21-month peak, fueled by aggressive tightening expectations from the US and heightened demand for safe-haven assets. Strong performance against the euro and sterling is push",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Gold little changed ahead of US payrolls data",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms",
-      "date": "Fri, 04 Dec 2026",
-      "desc": "Gold prices have stabilized following a significant increase, fueled by safe-haven demand amidst a sharp drop in cryptocurrency values. Investors are watchfully anticipating the forthcoming US nonfarm",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms",
-      "date": "Fri, 04 Dec 2026",
-      "desc": "On Friday, oil prices exhibited minimal shifts as growing US crude and fuel stockpiles helped calm the market. The US Energy Information Administration indicated a rise in crude inventories and refine",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Stock Market Live Updates | Opening Bell: Sensex off to choppy start ahead of RBI MPC decision, Nifty below 25,600; India VIX eases 5%",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms",
       "date": "Fri, 04 Dec 2026",
       "desc": " ",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
-      "source": "Moneycontrol",
-      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
-      "date": "Tue, 23 Apr 2024",
-      "desc": " Analysts expect the market to maintain the bullish undertone as elections and corporate earnings season continue",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
-      "source": "Moneycontrol",
-      "link": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
-      "date": "Tue, 23 Apr 2024",
-      "desc": " Broader markets outperformed benchmarks, with the BSE Midcap and BSE Smallcap rising up to 0.9 percent",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
-      "source": "Moneycontrol",
-      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
-      "date": "Tue, 23 Apr 2024",
-      "desc": " India VIX, which measures near-term volatility saw a sharp fall of 18 percent to trade around 10.42",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "RBI MPC meeting: 25 bps or 50 bps \u2014 Market mixed over rate hike bets; expects these segments and stocks to act positive",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-25-bps-or-50-bps-market-mixed-over-rate-hike-bets-expects-these-segments-and-stocks-to-act-positive-11796352393068.html",
+      "title": "Anthropic to join Nasdaq-100: What this means for the Claude chatbot-maker",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-to-join-nasdaq-100-what-this-means-for-the-claude-chatbot-maker/slideshow/136455428.cms",
       "date": "Fri, 04 Dec 2026",
-      "desc": "RBI MPC meeting: Market is expecting a rate hike announcement during Governor Sanjay Malhotra's speech on Friday",
+      "desc": "Anthropic is set to join the Nasdaq 100 on December 21, marking a major milestone for the AI industry. The inclusion could trigger significant passive fund buying, boost liquidity and intensify invest",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html",
+      "title": "Geojit Financial Services launches digital account opening facility for NRIs",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/geojit-financial-services-launches-digital-account-opening-facility-for-nris/articleshow/136455016.cms",
       "date": "Fri, 04 Dec 2026",
-      "desc": "The Indian market outlook was cautious ahead of the RBI announcement, with GIFT Nifty indicating a lower opening after domestic shares fell for a third session. Business highlights included IEX\u2019s high",
+      "desc": "Geojit Financial Services has introduced a digital account-opening facility for non-resident Indians to facilitate investments. This initiative allows NRIs living in compliant countries to open tradin",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Indian shares set to open higher ahead of the expected RBI rate hike",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html",
+      "title": "Puravankara eyes Rs 650cr revenue from new housing project in Bengaluru",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/puravankara-eyes-rs-650cr-revenue-from-new-housing-project-in-bengaluru/articleshow/136454974.cms",
       "date": "Fri, 04 Dec 2026",
-      "desc": "The Reserve Bank of India's policy decision, due at 10 am, will be significant for markets and the economy as rising inflation has prompted some analysts to call for an outsized 50-basis-point rate hi",
+      "desc": "Puravankara Ltd plans to launch a new luxury residential project named Purva Horizon in Bengaluru soon. The project is expected to generate an estimated revenue of Rs 650 crore upon completion. Locate",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Indian firms see FY27 earnings upgrades\u2014only the third in two decades: Jefferies\u2019 Abhinav Sinha",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/mark-to-market/indian-firms-see-fy27-earnings-upgrades-only-the-third-in-two-decades-11796290065629.html",
+      "title": "Sattva Group aims Rs 900 cr revenue from luxury housing project in Hyderabad",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/sattva-group-aims-rs-900-cr-revenue-from-luxury-housing-project-in-hyderabad/articleshow/136454874.cms",
       "date": "Fri, 04 Dec 2026",
-      "desc": "Jefferies analyst Abhinav Sinha Sinha also said India\u2019s real GDP growth for FY27 is estimated at 7.25-7.75%, nominal GDP growth at 12.0-12.5%, and that consumption data may stay reasonably strong in t",
+      "desc": "Sattva Group has proudly unveiled their latest luxury housing venture, Sattva Amora, located in Hyderabad. This exclusive project features 42 opulent villas nestled in the tranquil area of Manchirevul",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html",
+      "title": "India bonds steady, shrug off outsized RBI rate hike",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms",
       "date": "Fri, 04 Dec 2026",
-      "desc": "Indian equities are expected to trade cautiously ahead of the RBI\u2019s monetary policy decision, with Nifty support near 25,500 and resistance around 25,800. Asian markets rose on strength in semiconduct",
+      "desc": "Indian government bonds ended steady after the Reserve Bank of India announced a 50 basis-point rate hike. The benchmark 6.94% 2036 bond yield settled slightly higher following the policy announcement",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "RBI MPC Meeting LIVE: Hike decision today at 10 AM; Watch Governor's speech - amid expectations, all eyes on impact",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html",
+      "title": "Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a month",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-27-in-a-month/slideshow/136454538.cms",
       "date": "Fri, 04 Dec 2026",
-      "desc": "RBI MPC Meeting LIVE: Governor Sanjay Malhotra is expected to announce the monetary policy decision today, December 4, at 10 am IST. The announcement will include the decision on the benchmark repo ra",
+      "desc": "Four BSE 100 stocks, including Divi's Laboratories, Apollo Hospitals and Kotak Mahindra Bank, hit fresh 52-week highs, with monthly gains of up to 27%. ",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "The Indian stock market is suddenly hot again. Money could keep pouring in.",
+      "title": "Shalimar Paints moves closer to Infra.Market merger as exchanges approve share-swap arrangement; how will the deal work?",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/the-indian-stock-market-is-suddenly-hot-again-money-could-keep-pouring-in-11796346284148.html",
+      "link": "https://www.livemint.com/market/stock-market-news/shalimar-paints-moves-closer-to-infra-market-merger-as-exchanges-approve-share-swap-arrangement-how-will-the-deal-work-11796388300420.html",
       "date": "Fri, 04 Dec 2026",
-      "desc": "Indian stocks are being buoyed a drop in domestic interest rates and a rapidly growing consumer economy.",
+      "desc": "Shalimar Paints has received in-principle BSE and NSE approval to issue shares and convertible preference shares in a share swap with participating Infra.Market shareholders.&amp;nbsp;",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Looking to buy defence stocks? Phillip Capital picks HAL, BEL, BDL, GRSE as top bets; which stock offers 57% upside?",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/looking-to-buy-defence-stocks-phillipcapital-picks-hal-bel-bdl-grse-as-top-bets-which-stock-offers-57-upside-11796383617945.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "PhillipCapital remains overweight on India\u2019s defence sector, citing rising budgets, domestic procurement, ammunition replenishment and export growth. It named Solar Industries, HAL, Data Patterns, GRS",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Gold, silver rates today 4 Dec 2026: MCX gold falls  \u20b93500, silver crashes  \u20b99500 ahead of US Fed meeting; key levels",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "MCX gold rate today in India is around  \u20b91,26,250 per 10 gm, down by more than  \u20b93,500 from the previous close of  \u20b91,29,813/10 gm",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Shree Renuka Sugars shares jump 7% today, gain 10% this week; what's driving the rally despite long-term losses?",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/shree-renuka-sugars-shares-jump-7-today-gain-10-this-week-whats-driving-the-rally-despite-long-term-losses-11796377797721.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "Shree Renuka Sugars rose 6.7% on Friday, extending its weekly gain to 10% as trading volumes surged. The rally came amid expectations of tighter sugar supplies after industry estimates forecast lower ",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "City Union Bank shares fell 6.15% on December 4, extending a two-session decline to about 11%, even as the Nifty Bank rose. Investors are weighing higher deposit costs and pressure on margins against ",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "RBI's 50 bps rate hike impact: Will fintech lenders face higher funding costs? What it means for loan platforms, brokers",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "Fintech stocks traded mixed on 4 December after the RBI raised its repo rate to 6% and announced measures for the sector. Paytm, PB Fintech and Angel One fell, while Groww gained. Analysts said higher",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Dividend, stock split, bonus shares-bound multibagger stock hits upper circuit for 28 days in a row, up 515% in 6 months",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/dividend-stock-split-bonus-shares-bound-multibagger-stock-hits-upper-circuit-for-28-days-in-a-row-up-515-in-6-months-11796371709083.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "Multibagger stock has been hitting upper circuit since 26th October 2026",
       "tags": [],
       "is_portfolio": false
     }
