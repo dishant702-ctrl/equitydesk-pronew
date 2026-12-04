@@ -1,224 +1,187 @@
 {
-  "updated_ist": "03 Dec 2026 07:24 IST",
+  "updated_ist": "04 Dec 2026 09:33 IST",
   "news": [
     {
-      "title": "Soframycin maker Encube Ethicals hits the market: is its US generics boom worth the price?",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/ipo/soframycin-maker-encube-ethicals-hits-the-market-is-its-us-generics-boom-worth-the-price-11796204421423.html",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "Strong margins and US scale power the  \u20b92,830-crore IPO, but rising US reliance, negative operating cash flow, and a steep valuation test the pitch.",
+      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+      "source": "Moneycontrol",
+      "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+      "date": "Tue, 23 Apr 2024",
+      "desc": " Grasim Industries, Bharti Airtel, Nestle India, Maruti Suzuki and HCL Technologies were the biggest Nifty gainers, while losers included Sun Pharma, BPCL, Reliance Industries, MM and Hindalco Industr",
       "tags": [
-        "RELIANCE",
+        "RELIANCE"
+      ],
+      "is_portfolio": true
+    },
+    {
+      "title": "Crypto crisis deepens as Bitcoin fails to offer refuge, demand for AI stocks as risk asset continues",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/cryptocurrency/crypto-crisis-depends-as-bitcoin-fails-to-offer-refuge-demand-for-ai-stocks-as-risk-asset-continues-11796345373191.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. The AI revolution has supplanted crypto as the defin",
+      "tags": [
         "ITC"
       ],
       "is_portfolio": true
     },
     {
-      "title": "Bitcoin Struggles at $60,000 as Risk Rebound Bypasses Crypto",
+      "title": "Brainbees Solutions among 5 stocks showing RSI Trending Up",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-5-stocks-showing-rsi-trending-up/slideshow/136439515.cms",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "Five Nifty 500 stocks gained over 4% and featured in StockEdge's RSI Trending Up scan for December 4. Netweb Technologies, Brainbees Solutions, Firstsource Solutions, Godawari Power &amp; Ispat and Tr",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "India\u2019s growth-stock trade roars back after a bruising 2025",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-growth-stock-trade-roars-back-after-a-bruising-2025/articleshow/136438958.cms",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "India\u2019s growth-stock strategy has bounced back in 2026 after a difficult 2025, with a long-short portfolio of high-growth stocks returning 12%. Strong earnings from consumer internet companies have dr",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "HDFC Life among 4 stocks closing below 200-DMA",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-life-among-4-stocks-closing-below-200-dma/slideshow/136438834.cms",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "Four Nifty500 stocks closed below their respective 200-day moving averages (DMA) on December 3, according to StockEdge\u2019s technical scan. Trading below the 200-DMA is generally considered a bearish sig",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "KKR-backed InCred Holdings sets IPO price band, eyes $1 billion valuation",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December ",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "The dollar has surged to a 21-month peak, fueled by aggressive tightening expectations from the US and heightened demand for safe-haven assets. Strong performance against the euro and sterling is push",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Gold little changed ahead of US payrolls data",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "Gold prices have stabilized following a significant increase, fueled by safe-haven demand amidst a sharp drop in cryptocurrency values. Investors are watchfully anticipating the forthcoming US nonfarm",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "On Friday, oil prices exhibited minimal shifts as growing US crude and fuel stockpiles helped calm the market. The US Energy Information Administration indicated a rise in crude inventories and refine",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Stock Market Live Updates | Opening Bell: Sensex off to choppy start ahead of RBI MPC decision, Nifty below 25,600; India VIX eases 5%",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
+      "date": "Fri, 04 Dec 2026",
+      "desc": " ",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+      "source": "Moneycontrol",
+      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+      "date": "Tue, 23 Apr 2024",
+      "desc": " Analysts expect the market to maintain the bullish undertone as elections and corporate earnings season continue",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+      "source": "Moneycontrol",
+      "link": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+      "date": "Tue, 23 Apr 2024",
+      "desc": " Broader markets outperformed benchmarks, with the BSE Midcap and BSE Smallcap rising up to 0.9 percent",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+      "source": "Moneycontrol",
+      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+      "date": "Tue, 23 Apr 2024",
+      "desc": " India VIX, which measures near-term volatility saw a sharp fall of 18 percent to trade around 10.42",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "RBI MPC meeting: 25 bps or 50 bps \u2014 Market mixed over rate hike bets; expects these segments and stocks to act positive",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/bitcoin-struggles-at-60-000-as-risk-rebound-bypasses-crypto-11796249307093.html",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "Bitcoin struggled to hold above $60,000 on Wednesday, missing out on this week\u2019s gains in stocks as crypto traders braced for further losses well into next year.",
-      "tags": [
-        "ITC"
-      ],
-      "is_portfolio": true
-    },
-    {
-      "title": "Global Market Today: Asian stocks post modest gains, oil advances",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "The rotation out of tech shares left the Nasdaq 100 Index 0.6% lower on Wednesday, while the S&amp;P 500 was little changed. Caution persisted in early Asian trading as US equity-index futures decline",
+      "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-25-bps-or-50-bps-market-mixed-over-rate-hike-bets-expects-these-segments-and-stocks-to-act-positive-11796352393068.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "RBI MPC meeting: Market is expecting a rate hike announcement during Governor Sanjay Malhotra's speech on Friday",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "Answering questions from legislators in Washington, the Nvidia co-founder said \"he had seen reports that chip smuggling had occurred, and that he did not deny it,\" according to a readout from the Hous",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Why Warren Buffett largely stayed away from India's booming economy",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "Warren Buffet's relationship with India's economy was largely limited throughout his career to limited investments and one visit. He made a notable $300 million investment in Paytm, which eventually i",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after ",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India\u2019s anti-money laundering laws. The company reportedl",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "On Wednesday, the government approved urban infrastructure projects exceeding Rs 6,100 crore across six states, including Tamil Nadu and Andhra Pradesh. These projects encompass various urban initiati",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "Indian markets declined amid profit booking, rising crude prices, rupee weakness and global uncertainty. Amid volatility, market expert Sachin Gupta recommends three stocks\u2014Ipca Laboratories, Trent an",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "Union Minister Tokhan Sahu urged real estate firms to prioritize affordable housing and rental initiatives while stressing the need for consumer-driven construction methods. He warned against misalloc",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Buffett amassed billions with a simple strategy: Do your homework",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/buffett-amassed-billions-with-a-simple-strategy-do-your-homework-126120201477_1.html",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "Buffett gave away at least $66 bn worth of stock and left plans for his children to donate to charity his remaining stock in Berkshire Hathaway",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "Sensex falls 1.01% and Nifty 50 drops 0.86% as IT, banking and heavyweight stocks lead broad-based selling ahead of the RBI policy decision.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "BSE gets Sebi's approval to launch derivatives on MSCI India index",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/bse-gets-sebi-s-approval-to-launch-derivatives-on-msci-india-index-126120201363_1.html",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "The exchange plans to introduce cash-settled monthly futures and options contracts on the index, which comprises 165 stocks and represents about 85 per cent of India's equity universe.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Sebi flags risks of unregulated foreign securities after account breaches",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/sebi-flags-risks-of-unregulated-foreign-securities-after-account-breaches-126120201234_1.html",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "The regulator said investors holding overseas securities may not have access to its grievance redressal mechanisms or investor protection benefits in case of disputes",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Divi's Labs gains 2%, hits record high; Laurus Labs, Sai Life also shine",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/divi-s-labs-gains-2-hits-record-high-laurus-labs-sai-life-also-shine-126120200579_1.html",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "In the past month, the stock price of Divi's Labs (up 25%) and Sai Life (up 22%) outperformed the market, while Laurus Labs (up 9%) moved in tandem with the BSE Sensex.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Multibagger stock: Why are Aether Industries shares up 5% in trade?",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/multibagger-stock-why-are-aether-industries-shares-up-5-in-trade-126120200556_1.html",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "Aether Industries share price: Today's move marked the stock's sixth consecutive session of gains. The counter has surged as much as 20 per cent during the period.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Crude-sensitive stocks fall as oil tops $96; BPCL, HPCL top laggards",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/crude-sensitive-stocks-fall-as-oil-tops-96-bpcl-hpcl-top-laggards-126120200525_1.html",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "Brent crude, the global oil benchmark, was trading above $95 per barrel despite a dip on Tuesday. It was up 1.45 per cent at $96.16,",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "DEE Development up 5% amid selloff as Equirus initiates coverage with LONG",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/dee-development-up-5-amid-selloff-as-equirus-initiates-coverage-with-long-126120200499_1.html",
-      "date": "Wed, 02 Dec 2026",
-      "desc": "Equirus initiated coverage on DEE Development stock with a LONG rating and a March 2028 target of \u20b9630, signalling 31 per cent upside from last close.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Falling metal prices can squeeze cable &amp; wire company margins in near term",
+      "title": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/falling-metal-prices-squeeze-cable-wire-margins-near-term-11796189038852.html",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "After buying copper and aluminium at peak prices, selling finished cables as the metal rates soften creates an inventory squeeze, even though lower input costs and channel restocking offer relief late",
+      "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "The Indian market outlook was cautious ahead of the RBI announcement, with GIFT Nifty indicating a lower opening after domestic shares fell for a third session. Business highlights included IEX\u2019s high",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+      "title": "Indian shares set to open higher ahead of the expected RBI rate hike",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-outlook-today-3-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796258349910.html",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "Indian markets are expected to open higher on Thursday, supported by positive global cues and a premium in Gift Nifty, after the Sensex and Nifty 50 fell for a second session. Investors remain cautiou",
+      "link": "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "The Reserve Bank of India's policy decision, due at 10 am, will be significant for markets and the economy as rising inflation has prompted some analysts to call for an outsized 50-basis-point rate hi",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Indian stocks look expensive as Buffett indicator rises to 134%, but global markets are pricier",
+      "title": "Indian firms see FY27 earnings upgrades\u2014only the third in two decades: Jefferies\u2019 Abhinav Sinha",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/warren-buffett-indicator-india-stock-market-11796213949558.html",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "India\u2019s Buffett indicator sits far above its long-term median. Experts advise selectivity, arguing that structural shifts and corporate earnings hold the key.",
+      "link": "https://www.livemint.com/market/mark-to-market/indian-firms-see-fy27-earnings-upgrades-only-the-third-in-two-decades-11796290065629.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "Jefferies analyst Abhinav Sinha Sinha also said India\u2019s real GDP growth for FY27 is estimated at 7.25-7.75%, nominal GDP growth at 12.0-12.5%, and that consumption data may stay reasonably strong in t",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Stock recommendations for 3 December from MarketSmith India",
+      "title": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-3-december-from-marketsmith-india-11796230150722.html",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "MarketSmith India reveals its top stock recommendations for today, 3 December. Get expert insights into the best-performing stocks to guide your investment decisions.",
+      "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "Indian equities are expected to trade cautiously ahead of the RBI\u2019s monetary policy decision, with Nifty support near 25,500 and resistance around 25,800. Asian markets rose on strength in semiconduct",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Drug Rehab Chain Eyes Muni Market for $616 Million Deal",
+      "title": "RBI MPC Meeting LIVE: Hike decision today at 10 AM; Watch Governor's speech - amid expectations, all eyes on impact",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/drug-rehab-chain-eyes-muni-market-for-616-million-deal-11796256232293.html",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "The board of the California Infrastructure and Economic Development Bank voted Wednesday to issue up to roughly $616 million in municipal bonds for a nonprofit organization to buy a chain of substance",
+      "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "RBI MPC Meeting LIVE: Governor Sanjay Malhotra is expected to announce the monetary policy decision today, December 4, at 10 am IST. The announcement will include the decision on the benchmark repo ra",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Warren Buffett Invested Little in India, But Inspired Many",
+      "title": "The Indian stock market is suddenly hot again. Money could keep pouring in.",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/warren-buffett-invested-little-in-india-but-inspired-many-11796247995396.html",
-      "date": "Thu, 03 Dec 2026",
-      "desc": "Warren Buffett had little investment exposure to India, either personally or through his holding company, Berkshire Hathaway. But his philosophy had an outsized influence on a generation of Indian inv",
+      "link": "https://www.livemint.com/market/the-indian-stock-market-is-suddenly-hot-again-money-could-keep-pouring-in-11796346284148.html",
+      "date": "Fri, 04 Dec 2026",
+      "desc": "Indian stocks are being buoyed a drop in domestic interest rates and a rapidly growing consumer economy.",
       "tags": [],
       "is_portfolio": false
     }
