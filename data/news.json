@@ -1,6 +1,28 @@
 {
-  "updated_ist": "16 Dec 2026 19:36 IST",
+  "updated_ist": "17 Dec 2026 14:59 IST",
   "news": [
+    {
+      "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
+      "date": "Thu, 17 Dec 2026",
+      "desc": " Between 2021 and 2026, companies erased Rs 9.2 lakh crore\u2014about 7% of the wealth created. TCS led the losses, shedding Rs 1.172 lakh crore as its total-return CAGR fell to minus 2%. Adani Green and A",
+      "tags": [
+        "TCS"
+      ],
+      "is_portfolio": true
+    },
+    {
+      "title": "How crypto markets evolved between 2025 and 2026",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/how-crypto-markets-evolved-between-2025-and-2026/articleshow/136809231.cms",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "After Bitcoin\u2019s strong 2025 and sharp 2026 correction, the article argues that crypto markets are maturing through cycles and becoming more tied to broader economic conditions. It highlights future cr",
+      "tags": [
+        "ITC"
+      ],
+      "is_portfolio": true
+    },
     {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
       "source": "Moneycontrol",
@@ -13,74 +35,56 @@
       "is_portfolio": true
     },
     {
-      "title": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
+      "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "The government repurchased 1.25 trillion rupees of bonds due in 2027-28 from the Reserve Bank of India, then issued 1.28 trillion rupees in longer-term securities maturing in 2036 and 2039 through a s",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconduct",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
+      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "HSBC plans to cut its reported equity by $8.5 billion after changing how it accounts for its 16% stake in BoCom. From January 1, 2027, the bank will value the holding at market prices rather than usin",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could exp",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Veritas Finance shares drop nearly 11 pc in market debut trade",
+      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Veritas Finance shares made a weak market debut on Wednesday, closing below their Rs 351 issue price. The stock opened at Rs 325 and ended at Rs 313.25 on the BSE, a 10.75 per cent decline; on the NSE",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Bren",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
+      "title": "Micron stock surges on expanded Apple deal ahead of earnings",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "InCred Holdings shares ended higher on debut, recovering from an initial listing discount on both exchanges. The stock listed at Rs 129 on BSE and Rs 129.80 on NSE, below its Rs 130 issue price. It cl",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Micron shares surge following an expanded $8.5 billion Apple partnership, alongside plans to expand Virginia manufacturing. AI-driven memory demand, supply shortages and upcoming earnings keep investo",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Mahindra Lifespace leases 41-acre Chennai land parcel to Princeton Digital Group",
+      "title": "Nestle India among 5 stocks showing RSI Trending Up",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/mahindra-lifespace-leases-41-acre-chennai-land-parcel-to-princeton-digital-group/articleshow/136792276.cms",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Mahindra Lifespace has leased 41.32 acres at its Chennai industrial park to Princeton Digital Group (PDG), expanding the company\u2019s development footprint at Origins by Mahindra to more than 51 acres. T",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/nestle-india-among-5-stocks-showing-rsi-trending-up/slideshow/136808965.cms",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Five Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 16, indicating strengthening price momentum as their RSI values crossed above 50 from below. ",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Nexus Select Trust acquires City Centre Mall in Patna from Ambuja Neotia Group for Rs 975 cr",
+      "title": "Laurus Labs among 5 stocks close crossing below VWAP",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Nexus Select Trust has agreed to buy Patna\u2019s City Centre mall from Ambuja Neotia Group for Rs 975 crore. The Grade A asset covers 376,000 square feet, including office space and other areas held on lo",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Dow Jones Live Updates: US stocks rebound as AI trade recovers ahead of economic data",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
-      "date": "Wed, 16 Dec 2026",
-      "desc": " ",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Indian bonds fall, hit by higher oil prices, US yields",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Indian government bond yields edged higher on Wednesday, ending a three-session rally as crude oil prices and US Treasury yields rebounded. The benchmark 2036 yield rose two basis points, while the ne",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/laurus-labs-among-5-stocks-close-crossing-below-vwap/slideshow/136808911.cms",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Five Nifty500 stocks closed more than 1.5% below their volume-weighted average prices on December 16, signalling intraday weakness, according to StockEdge technical scan data. ",
       "tags": [],
       "is_portfolio": false
     },
@@ -112,74 +116,146 @@
       "is_portfolio": false
     },
     {
-      "title": "Stocks to buy tomorrow: Lupin, HAL, Groww, Bajaj Auto; check price targets",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-lupin-hal-groww-bajaj-auto-check-price-targets-11797428731089.html",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Stocks to buy tomorrow for short term: Harish Jujarey of Prithvi Finmart has recommended four stocks to buy for swing trading. The top stocks to buy recommendations are: Lupin, HAL, Groww, and Bajaj A",
+      "title": "Poonawalla Fincorp jumps 3% to 52-week high after Jefferies raises target",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/poonawalla-fincorp-share-price-jumps-3-to-52-week-high-after-jefferies-raises-target-126121700605_1.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Jefferies believes Poonawalla Fincorp is entering a strong growth phase, with the new product scale-up seen driving a 35 per cent CAGR over FY26-28E.",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Nifty prediction for tomorrow, December 17: Experts turn cautious as index tests 20-DEMA; 25,500 make-or-break level",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-17-experts-turn-cautious-25-500-make-or-break-level-rsi-below-60-11797426441568.html",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Nifty prediction for tomorrow, December 17: Experts have turned cautious as Nifty closed just above 20-DEMA, placed at 25,605. Experts said that 25,500 would now act as a crucial support. On the other",
+      "title": "Zydus Lifesciences surges 8% on huge volumes; here's why",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/zydus-lifesciences-surges-8-on-huge-volumes-here-s-why-126121700577_1.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Zydus has received EIR from the USFDA for the group's manufacturing plant at Moraiya, Ahmedabad.",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Zen Technologies shares: Why Elara Capital sees 36% more upside in multibagger stock even after a 700% rally in 5 years",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/zen-technologies-shares-why-elara-capital-sees-36-more-upside-in-multibagger-stock-even-after-a-700-rally-in-5-years-11797424039364.html",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Elara Capital maintains a Buy rating on Zen Technologies, projecting 32% upside to  \u20b92,530. It cites expansion into drones, naval systems and battlefield management technology, alongside potential ord",
+      "title": "Sebi issues warning to PNB's former CFO over trading norms violations",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/sebi-issues-warning-to-pnb-s-former-cfo-over-trading-norms-violations-126121700579_1.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "The market regulator also flagged violations of provisions pertaining to contra trades by six designated persons of the bank, the lender said in an exchange filing",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Data Patterns, Godrej Prop shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Indian equities fell for a third straight session on concerns about tighter US monetary policy, with the Sensex down 1.09% and Nifty 0.90%. Analysts see Nifty 50 support near 25,500 and resistance aro",
+      "title": "Sebi targets dubious listed firms with trading ban, promoter asset freeze",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/sebi-exchanges-revise-trading-suspension-norms-listed-firms-126121700545_1.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Companies with unverifiable operations, assets or ownership could face suspension; promoters' entire shareholding to be frozen",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/us-stock-markets-today-nasdaq-futures-rise-as-nvidia-anthropic-chip-stocks-rally-ahead-of-retail-sales-pmi-data-11797422744813.html",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "US stock market futures climbed as Nvidia, Anthropic and major chip stocks rallied in pre-market trade. Investors now await US retail sales and PMI data for fresh cues on consumer demand, economic gro",
+      "title": "Glenmark hits new peak, soars 24% in 1 month; what's driving pharma stock?",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/glenmark-hits-new-peak-soars-24-in-1-month-what-s-driving-pharma-stock-126121700485_1.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Glenmark on Thursday informed exchanges that its wholly-owned subsidiary IGI received a \"Study May Proceed\" alert from the USFDA in respect of the Investigational New Drug application for ISB 2301.",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "IndusInd Bank: Can Motilal Oswal's Buy call and 30% upside target help the stock recover as bank eyes 1.5% RoA by FY30?",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/indusind-bank-can-motilal-oswals-buy-call-and-30-upside-target-help-the-stock-recover-as-bank-eyes-1-5-roa-by-fy30-11797419905770.html",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Motilal Oswal upgraded IndusInd Bank to Buy from Neutral, setting a target price of  \u20b91,250, about 30% above the report-date price. The brokerage cited improving asset quality, stronger leadership and",
+      "title": "Loan against mutual funds: Costs, margin calls and repayment risks",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/loan-against-mutual-funds-costs-margin-calls-and-repayment-risks-126121700440_1.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Borrowing against mutual fund units can be cheaper than a personal loan and avoids selling investments, but interest costs, fees and market declines pose risks",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Vedanta Demerger: How Group stocks performed in 6 months; 4 of 5 stocks fall - Which Anil Agarwal stock should you buy?",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/vedanta-demerger-how-group-stocks-performed-in-6-months-4-of-5-stocks-fall-which-anil-agarwal-stock-should-you-buy-11797406195780.html",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Six months after Vedanta\u2019s demerger, four of its five listed businesses trade below their listing prices, while Vedanta Iron &amp;amp; Steel is up 16.1%. Aluminium remains the group\u2019s most valuable an",
+      "title": "INOX India soars 12%, stock hits new high on healthy business outlook",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/inox-india-soars-12-stock-hits-new-high-on-healthy-business-outlook-126121700342_1.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "INOX India's consolidated EBITDA margins are likely to remain healthy in the range of 19%-21% over the medium term, supported by high-margin orders, says Ind-Ra.",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Nvidia shares down 45% since affair row! How Jensen Huang's new revelations, China chip halt will impact shares' future?",
+      "title": "Why are Patanjali shares down 9% at 52-week low despite \u20b9965-cr buyback?",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/patanjali-shares-tumble-9-to-52-week-low-despite-965-crore-buyback-plan-126121700341_1.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Patanjali's share buyback is priced at a 21 per cent premium to the stock's last closing price of \u20b9330 apiece on the BSE.",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Ixigo's Yatra bet: from booking trains to managing corporate travel",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/nvidia-shares-down-45-since-affair-row-how-jensen-huangs-new-revelations-china-chip-halt-will-impact-shares-future-11797415264241.html",
-      "date": "Wed, 16 Dec 2026",
-      "desc": "Nvidia faces a fresh double blow as CEO Jensen Huang's latest affair revelations raise leadership concerns, while the suspension of key AI chip shipments threatens its China business. With the stock a",
+      "link": "https://www.livemint.com/market/mark-to-market/ixigo-yatra-acquisition-deal-value-strategic-benefits-11797492988375.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "The  \u20b91,730 crore acquisition will give Ixigo access to Yatra's corporate network, opening up cross-selling and technology-led cost synergies.",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Carlsberg India IPO: what\u2019s actually brewing for investors",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Carlsberg India\u2019s  \u20b93,673-crore IPO offers investors a fast-growing brewer, but its profits are lagging sales. Here are the risks investors should weigh before subscribing to the IPO",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Anjali LabTech IPO: Can its lucrative machine business offset the risks of making diamonds?",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/anjali-labtech-ipo-lgd-machinery-business-growth-risks-11797479611319.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Diamond-growing machines account for a third of Anjali LabTech\u2019s revenue but nearly two-thirds of its segment profits. Can the company sustain its enviable profitability as it bets big on growing diam",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Stocks to buy for short term: Nestle, Prestige, Star Health - Kotak Neo suggests 3 shares | Check targets, stop loss",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-nestle-prestige-star-health-kotak-neo-suggests-3-shares-check-targets-stop-loss-11797495261179.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Indian markets fell to three-week lows as surging crude prices outweighed optimism over the India-EU trade deal. His short-term picks are Nestle India, Prestige Estates and Star Health, with targets o",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "IndusInd shifts from firefighting to growth, but execution will be key",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "From its 52-week low of  \u20b9750.50 in March 2026, the stock has rallied 30%. However, so far in CY26, it has fetched 10% returns, largely in line with the Nifty Private Bank Index. Can the bank\u2019s new th",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "IPO Listings Today: Lalbaba Engineering vs Social Worth Technologies - Gains, discount vs share price band; What's next?",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-lalbaba-engineering-vs-social-worth-technologies-gains-discount-vs-share-price-band-whats-next-11797494213128.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Lalbaba Engineering debuted on the exchanges at roughly 26% above its IPO price, while Social Worth Technologies listed at a discount. Both stocks later traded above their issue prices. Analyst Mahesh",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Stock under  \u20b9200: Orient Electric share price zooms 16% as HDFC Securities tags 'Buy'; target price, rating rationale",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/stock-under-rs-200-orient-electric-share-price-zooms-16-as-hdfc-securities-tags-buy-target-price-rating-rationale-11797496095107.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Stock under  \u20b9200: Orient Electric share price zoomed 16% on Thursday after HDFC Securities maintained \u2018buy\u2019 rating on the stock. The brokerage sees 85 per cent upside in the stock.",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Carlsberg India IPO Review: Should you apply or avoid? Price band, bidding open close dates, minimum investment and more",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-review-should-you-apply-or-avoid-price-band-bidding-open-close-dates-minimum-investment-and-more-11797492522673.html",
+      "date": "Thu, 17 Dec 2026",
+      "desc": "Carlsberg India\u2019s IPO, priced at  \u20b9404\u2013425 per share, was subscribed about 42% on day one, with stronger retail and non-institutional demand and no QIB participation.&amp;nbsp;",
       "tags": [],
       "is_portfolio": false
     }
