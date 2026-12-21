@@ -1,16 +1,52 @@
 {
-  "updated_ist": "21 Dec 2026 15:48 IST",
+  "updated_ist": "22 Dec 2026 01:24 IST",
   "news": [
     {
-      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
-      "source": "Moneycontrol",
-      "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
-      "date": "Tue, 23 Apr 2024",
-      "desc": " Grasim Industries, Bharti Airtel, Nestle India, Maruti Suzuki and HCL Technologies were the biggest Nifty gainers, while losers included Sun Pharma, BPCL, Reliance Industries, MM and Hindalco Industr",
+      "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
+      "date": "Mon, 21 Dec 2026",
+      "desc": "Bitcoin's latest correction stems from five factors rather than industry failures: rising US interest rates, institutional ETF outflows, leveraged liquidations, shifting investor money towards AI and ",
       "tags": [
-        "RELIANCE"
+        "ITC"
       ],
       "is_portfolio": true
+    },
+    {
+      "title": "US Stock Market Live: US stocks rise as megacap rally offsets chip weakness",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
+      "date": "Mon, 21 Dec 2026",
+      "desc": " ",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
+      "date": "Mon, 21 Dec 2026",
+      "desc": "Six IPOs across the mainboard and SME segments are set to open this week, collectively aiming to raise Rs 4,089 crore. Check issue dates, sizes and price bands. ",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
+      "date": "Mon, 21 Dec 2026",
+      "desc": "Seven BSE 200 stocks touched fresh 52-week lows on Monday as the Sensex plunged 377 points to 83,277. Ambuja Cements, Patanjali Foods, Suzlon Energy and Waaree Energies were among stocks facing signif",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
+      "date": "Mon, 21 Dec 2026",
+      "desc": "The rupee slipped four paise to close at 92.42, extending its losses to a fourth straight session. A stronger dollar, crude oil pressures and weak equities weighed on the currency, though inflows offe",
+      "tags": [],
+      "is_portfolio": false
     },
     {
       "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
@@ -40,74 +76,65 @@
       "is_portfolio": false
     },
     {
-      "title": "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
+      "title": "MCX revives bullion index futures, offering exposure to gold and silver",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "General Mills shares are down about 35% year-to-date, heading for a fourth straight annual decline as falling sales volumes, input-cost inflation and margin pressure weigh.   ",
+      "desc": "The cash-settled bullion index contract offers exposure to gold and silver futures, with a cross-margin facility that can lower initial margin requirements by up to 75 per cent",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Global markets brace for volatile 2027: 5 key themes investors should watch",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-brace-for-volatile-2027-5-key-themes-investors-should-watch/slideshow/136911827.cms",
+      "title": "CBI books suspended SEBI official, two others over 'multi-crore bribery'",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/cbi-books-suspended-sebi-official-two-others-over-multi-crore-bribery-126122100608_1.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "Global markets face a volatile 2027 as geopolitical tensions, inflation, rising interest rates and recession fears cloud the outlook. Investors will track US inflation data and key economic indicators",
+      "desc": "The CBI has booked a suspended senior Securities and Exchange Board of India (SEBI) official and two others in connection with a suspected multi-crore bribery and off-market share-pledging scheme to m",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms",
+      "title": "CLSA India begins single-stock futures trading on NSE IX in GIFT City",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/clsa-india-begins-single-stock-futures-trading-on-nse-ix-in-gift-city-126122101302_1.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "The rupee rose 14 paise to 92.24 against the US dollar in early Monday trading, aided by inflows, despite concerns over higher oil prices, a stronger dollar and possible Federal Reserve rate hikes. Fo",
+      "desc": "CLSA India is the first foreign broker to begin operations on NSE IX with its own broking and clearing membership, offering access to dollar-denominated stock futures",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Raymond, KSH International among 5 smallcap stocks that turned every Rs 1 lakh into over Rs 2 lakh in 2026",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/raymond-ksh-international-among-5-smallcap-stocks-that-turned-every-rs-1-lakh-into-over-rs-2-lakh-in-2026/slideshow/136911119.cms",
+      "title": "IIFL Finance shares plunge 12.3% amid \u20b99,292 crore tax penalty concerns",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/iifl-finance-shares-plunge-12-3-amid-9-292-crore-tax-penalty-concerns-126122101127_1.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "Smallcap stocks have outperformed midcaps in 2026, with five companies delivering over 100% returns. Bliss GVS Pharma topped the list, multiplying Rs 1 lakh into Rs 4.63 lakh. ",
+      "desc": "The Bombay High Court has stayed proceedings related to the proposed \u20b99,292 crore income-tax penalty over alleged cash transaction violations until the tribunal rules on the case",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
+      "title": "Nabard raises \u20b97,524 crore at 8.49%; Sidbi to tap bond market on Tuesday",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/nabard-raises-7-524-crore-at-8-49-sidbi-to-tap-bond-market-on-tuesday-126122101062_1.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "On 21 December, the RSI Trending Up scan flagged five Nifty500 stocks that gained over 3.5%, based on StockEdge data. Each saw its RSI cross above 50 from below, a sign of strengthening price momentum",
+      "desc": "Corporate bond issuances are expected to gather pace in the fourth quarter of FY27, with monthly fundraising likely to exceed \u20b91 trillion between December and March",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
-      "source": "Moneycontrol",
-      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
-      "date": "Tue, 23 Apr 2024",
-      "desc": " Analysts expect the market to maintain the bullish undertone as elections and corporate earnings season continue",
+      "title": "Cyber fears, credit worries drag PSB shares lower; PSU Bank index falls",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html",
+      "date": "Mon, 21 Dec 2026",
+      "desc": "Cyberattack fears, potential pension-related provisioning, asset quality concerns and rising bond yields weigh on investor sentiment, with all 12 index constituents ending in the red",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
-      "source": "Moneycontrol",
-      "link": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
-      "date": "Tue, 23 Apr 2024",
-      "desc": " Broader markets outperformed benchmarks, with the BSE Midcap and BSE Smallcap rising up to 0.9 percent",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
-      "source": "Moneycontrol",
-      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
-      "date": "Tue, 23 Apr 2024",
-      "desc": " India VIX, which measures near-term volatility saw a sharp fall of 18 percent to trade around 10.42",
+      "title": "Sebi warns investors against unregulated fractional real estate platforms",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/sebi-warns-investors-against-unregulated-fractional-real-estate-platforms-126122100727_1.html",
+      "date": "Mon, 21 Dec 2026",
+      "desc": "The markets regulator advised investors to exercise caution and consider investing through registered REITs and SM-REITs, highlighting safeguards under its regulatory framework",
       "tags": [],
       "is_portfolio": false
     },
@@ -121,137 +148,74 @@
       "is_portfolio": false
     },
     {
-      "title": "Sensex rejig: Trent gains 3%, Shriram Finance slips post changes",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/sensex-rejig-trent-gains-3-shriram-finance-slips-post-changes-126122100564_1.html",
-      "date": "Mon, 21 Dec 2026",
-      "desc": "The Sensex rebalancing took effect from Monday, December 21. Shriram Finance replaced Trent in the index as part of the reconstitution announced by BSE in November.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Volume shocker: Capri Global Capital plunges 10% post QIB issue",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/volume-shocker-capri-global-capital-plunges-10-post-qib-issue-126122100446_1.html",
-      "date": "Mon, 21 Dec 2026",
-      "desc": "Till 01:42 PM on Monday, a combined 16.98 million shares representing 1.5% of Capri Global Capital's total equity changed hands on the NSE and BSE.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Bank of Maharashtra tanks 6% on \u20b992-cr cyber fraud; sees no material impact",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/bank-of-maharashtra-share-tanks-6-on-92-cr-cyber-fraud-sees-no-material-impact-126122100386_1.html",
-      "date": "Mon, 21 Dec 2026",
-      "desc": "The cyberattack on Bank of Maharashtra involved the alleged siphoning of \u20b992.54 crore from institutional accounts.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "GQG Partners offloads $1 bn stake in Adani Enterprises amid stock decline",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/gqg-partners-offloads-1-bn-stake-in-adani-enterprises-amid-stock-decline-126122100413_1.html",
-      "date": "Mon, 21 Dec 2026",
-      "desc": "SBI Mutual Fund and ICICI Prudential Asset Management were among the buyers while other buyers include HDFC Asset Management, FMR LLC and BlackRock Inc",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Hyundai Motor India down 4th straight day; ICICI Sec retains 'Buy' rating",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/hyundai-motor-india-down-4th-straight-day-icici-sec-retains-buy-rating-126122100406_1.html",
-      "date": "Mon, 21 Dec 2026",
-      "desc": "Hyundai Motor India declined 5.4% in the last four straight trading sessions, and shed 17.2% from its November high of \u20b92,248.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Record money flows into Category III AIFs, but SIFs are closing in",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/category-iii-aif-record-inflows-sifs-emerging-competition-126122100375_1.html",
-      "date": "Mon, 21 Dec 2026",
-      "desc": "Category III AIFs accounted for 58 per cent of all AIF inflows in the September quarter, but fund managers expect specialised investment funds to take a share of long-short flows",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Patanjali Foods shares fall 5% as company revisits \u20b9965 crore buyback terms",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/patanjali-foods-shares-fall-5-as-company-revisits-965-crore-buyback-terms-126122100360_1.html",
-      "date": "Mon, 21 Dec 2026",
-      "desc": "Patanjali Foods said market volatility and the decline in its share price could make proceeding with the existing buyback terms unfavourable for shareholders.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027",
+      "title": "Wall Street higher\u00a0as investors eye AI, inflation risks",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html",
-      "date": "Mon, 21 Dec 2026",
-      "desc": "Anthropic stock price today is around $155, which is around 87% higher than the Anthropic IPO price of $83 per equity share",
+      "link": "https://www.livemint.com/market/wall-street-higher-as-investors-eye-ai-inflation-risks-11797879079746.html",
+      "date": "Tue, 22 Dec 2026",
+      "desc": "GLOBAL-MARKETS/ (WRAPUP 6):GLOBAL MARKETS-Wall Street higher\u00a0as investors eye AI, inflation risks",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "IIFL Finance share price crashes 13% to 6-month low on  \u20b99,292 crore tax penalty threat; key levels to watch",
+      "title": "Carlsberg India's  \u20b93,672-crore IPO has its allotment on 22 Dec \u2014 listing date, FY26 revenue, profit and key details",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/iifl-finance-share-price-crashes-13-to-6-month-low-on-rs-9292-crore-tax-penalty-threat-key-levels-to-watch-11797844701053.html",
+      "link": "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "IIFL Finance shares crashed more than 13 per cent to hit a six-month low amid reports of a potential  \u20b99,292 crore tax penalty",
+      "desc": "Carlsberg India\u2019s  \u20b93,672.80-crore IPO was subscribed 64.76 times, with qualified institutional buyers subscribing 178 times. Allotment is due on December 22, ahead of a proposed December 24 listing o",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Indian Bank is the best all-round PSU lender, says expert; how it compares with SBI and Bank of Maharashtra",
+      "title": "Sudarshan Chemical shares in focus as board considers bonus issue; shares rebound over 50% from March lows",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/indian-bank-is-the-best-all-round-psu-lender-says-expert-how-it-compares-with-sbi-and-bank-of-maharashtra-11797844862140.html",
+      "link": "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-shares-in-focus-as-board-considers-bonus-issue-shares-rebound-over-50-from-march-lows-11797865503422.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "Analyst Gaurav Sharma views Indian Bank as the best balance of performance and scale among major public sector banks, citing strong margins, returns, asset quality and guided loan growth. Bank of Maha",
+      "desc": "Sudarshan Chemical\u2019s board will consider a bonus share issue on December 24, 2026, subject to shareholder approval. The company has closed its trading window from December 21 to 26. Shares have reboun",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "HDFC Bank, Nestle India, Godawari Power, Rentomojo and more: Nirmal Bang shares New Year 2027 picks; check targets",
+      "title": "Nvidia GPU rental rates fall 7.4% in December; Blackwell prices could decline another 48% in 2027, says Jefferies",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-nestle-india-godawari-power-rentomojo-and-more-nirmal-bang-shares-new-year-2027-picks-check-targets-11797844159678.html",
+      "link": "https://www.livemint.com/market/nvidia-gpu-rental-rates-fall-7-4-in-december-blackwell-prices-could-decline-another-48-in-2027-says-jefferies-11797863613769.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "Stocks to buy in 2027: Nirmal Bang has shared its list of fundamental stock picks for 2027. The list includes HDFC Bank, Nestle India, GNG Electronics, Godawari Power and Ispat, Rentomojo and Symbiote",
+      "desc": "Jefferies estimates Nvidia's Blackwell B300 and B200 GPU rental rates could fall another 48% and 40%, respectively, while allowing operators to recover their investments within 24 months, amid expandi",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Gold price prediction: Yellow metal continues its weak trend | Can it fall below  \u20b91,21,000 per 10 gm? Forecast by expert",
+      "title": "Anthropic shares turn volatile ahead of Nasdaq 100 inclusion, fall 2% in premarket but remain up 87% from IPO",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/commodities/gold-price-prediction-yellow-metal-continues-its-weak-trend-can-it-fall-below-1-21-000-per-10-gm-forecast-by-expert-11797842172572.html",
+      "link": "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "Gold price prediction: On the Multi Commodity Exchange (MCX), February 2027 gold futures were trading at around  \u20b91,25,738 per 10 grams, down  \u20b91,335 or 1.05% from the previous close of  \u20b91,27,073.",
+      "desc": "Anthropic shares fell 2% ahead of joining the Nasdaq 100, where the AI company is expected to attract significant passive investment. The inclusion comes as more than 1.3 billion shares are set to bec",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "NSE, Jio Platforms, LG Electronics could enter large-cap club in AMFI rejig 2027; check full list",
+      "title": "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/nse-jio-platforms-lg-electronics-could-enter-large-cap-club-in-amfi-rejig-2027-check-full-list-11797841936552.html",
+      "link": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "NSE, Jio Platforms and Bosch are among 10 stocks that may enter the large-cap category in the AMFI rejig. Meanwhile, Vedanta, IRFC and HDFC AMC may slip to mid-cap, according to Nuvama",
+      "desc": "Banking shares fell sharply on Monday, with the Nifty Bank down 1.57% to 62,906, its steepest daily drop in a month. Investor concerns followed reports of a proposed increase in foreign investment lim",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Stock market outlook 2027: Nifty may hit 28,000; Mirae Asset Sharekhan's Saurabh Prasad prefers largecaps | Shares List",
+      "title": "This small-cap auto stock surged 210% since listing; aerospace acquisition adds a new growth engine. Good time to buy?",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-nifty-may-hit-28-000-mirae-asset-sharekhans-saurabh-prasad-prefers-largecaps-shares-list-11797841841790.html",
+      "link": "https://www.livemint.com/market/stock-market-news/this-small-cap-auto-stock-surged-210-since-listing-aerospace-acquisition-adds-a-new-growth-engine-good-time-to-buy-11797853180418.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "Stock market outlook 2027: Saurabh Prasad of Mirae Asset Sharekhan said that Indian stock market may deliver 10-12% return in 2027, with Nifty showing the levels of 28,000. The market expert also said",
+      "desc": "Belrise Industries shares jumped 15.6% to  \u20b9279, their biggest single-day gain since listing, after the company agreed to acquire Spanish aerostructures maker AE Group for about  \u20b9900 crore. The deal ",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Vedanta Oil and Gas shares: Anil Agarwal-owned stock crashes 6%; opportunity to buy or wait for more dip? Experts' views",
+      "title": "Nifty prediction for tomorrow: Can index crash to 25,000? Experts warn of deeper correction if this level breaks",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/vedanta-oil-and-gas-shares-anil-agarwal-owned-stock-crashes-6-opportunity-to-buy-or-wait-for-more-dip-experts-views-11797837250402.html",
+      "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-can-index-crash-to-25000-experts-warn-of-deeper-correction-if-this-level-breaks-11797851122523.html",
       "date": "Mon, 21 Dec 2026",
-      "desc": "Vedanta Oil and Gas share price today opened with downside gap at  \u20b926.50 per share and touched an intraday low of  \u20b924.45 per share, logging 8% loss against previous close of  \u20b926.68 per share",
+      "desc": "Nifty prediction for tomorrow: Nifty 50 ended lower on Monday amid profit booking in banking and metal stocks. Will the 25,400 support hold, or could the index slide towards 25,000?",
       "tags": [],
       "is_portfolio": false
     }
