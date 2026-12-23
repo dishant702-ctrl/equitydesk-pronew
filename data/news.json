@@ -1,5 +1,5 @@
 {
-  "updated_ist": "23 Dec 2026 15:14 IST",
+  "updated_ist": "23 Dec 2026 22:24 IST",
   "news": [
     {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
@@ -13,74 +13,85 @@
       "is_portfolio": true
     },
     {
-      "title": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
+      "title": "TCS Q3 results, dividend announcement date and time: Quarterly earnings schedule declared in exchange filing - Details",
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html",
       "date": "Wed, 23 Dec 2026",
-      "desc": "Indian sectors witnessed significant fund outflows in 2026, led by oil and gas, FMCG, automobiles and power. Financial services and telecom also recorded withdrawals, highlighting shifting investor al",
+      "desc": "TCS will meet on January 12, 2027, to review its Q3FY27 results and consider a third interim dividend. January 16 is the record date if the dividend is declared. The company previously paid interim di",
+      "tags": [
+        "TCS"
+      ],
+      "is_portfolio": true
+    },
+    {
+      "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
+      "date": "Wed, 23 Dec 2026",
+      "desc": "Choice Equity Broking's Sachin Gupta recommends buying ASK Automotive, Paytm and Medanta for Thursday, citing improving technical indicators, key support levels and potential upside towards their resp",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
+      "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
+      "date": "Wed, 23 Dec 2026",
+      "desc": "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of fund",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
+      "date": "Wed, 23 Dec 2026",
+      "desc": "Wall Street indexes traded unevenly Wednesday as technology losses offset gains across the market sectors. November inflation and economic growth reinforced expectations that Federal Reserve rates cou",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "India bonds climb as oil slide sparks bargain buying",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
+      "date": "Wed, 23 Dec 2026",
+      "desc": "Indian government bonds advanced Wednesday as cheaper crude encouraged buying and pushed benchmark yields lower. The 2036 bond yield declined four basis points, while longer-dated debt rebounded after",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "US Market Live Updates: US stocks steady after inflation data reinforces Fed rate hike outlook",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
       "date": "Wed, 23 Dec 2026",
       "desc": " ",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+      "title": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
       "date": "Wed, 23 Dec 2026",
-      "desc": "Intel and AMD shares fell sharply as fresh US curbs on chip exports to China triggered a wider sell-off in technology stocks.  ",
+      "desc": "127 NSE 500 stocks gained over 20% in 2026, with earnings growth driving outperformance. What does this mean for investors as Emkay sees Nifty at 29,500 in 2027? ",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "MP Materials stock surges 13%: What's driving the rally?",
+      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
       "date": "Wed, 23 Dec 2026",
-      "desc": " MP Materials shares surged on US-China trade tensions, rare-earth supply concerns, Pentagon price support, and strong production growth, boosting investor confidence in its strategic importance. ",
+      "desc": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and ",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
+      "title": "Rupee dips as year-end flows, oil worries pinch",
       "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms",
       "date": "Wed, 23 Dec 2026",
-      "desc": "Shares of Indian solar module makers have come under heavy selling pressure on falling module prices, oversupply in domestic manufacturing and the government's pause on fresh PM Surya Ghar application",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
-      "date": "Wed, 23 Dec 2026",
-      "desc": "Sharekhan expects 10\u201312% equity returns in 2027, driven by earnings growth rather than valuation expansion. Selections span large-, mid- and small-cap companies linked to defence, energy transition, u",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "India bonds boxed in; oil spike adds to caution",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
-      "date": "Wed, 23 Dec 2026",
-      "desc": "Indian government bonds traded in a narrow range as rising oil prices and thin year-end activity shaped sentiment. The 2036 yield eased to 7.2757% from 7.2821%, though traders warned it could climb fu",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Multibagger stocks: Sensex, Nifty down 3% but these 10 stocks rallied up to 430% in 2026. Do you own any?",
-      "source": "Economic Times",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-stocks-sensex-nifty-down-3-but-these-10-stocks-rallied-up-to-430-in-2026-do-you-own-any/slideshow/136969638.cms",
-      "date": "Wed, 23 Dec 2026",
-      "desc": "Despite a three percent decline in the Sensex and Nifty in 2026, several listed companies delivered strong gains. Among firms valued above Rs 1,000 crore, returns ranged from 258 to 429 percent. Sigma",
+      "desc": "The rupee ended Wednesday at 92.8450 per dollar after briefly slipping to a three-week low, extending a one-percent decline across six sessions. Year-end dollar buying and elevated oil prices weighed ",
       "tags": [],
       "is_portfolio": false
     },
@@ -112,6 +123,51 @@
       "is_portfolio": false
     },
     {
+      "title": "Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html",
+      "date": "Wed, 23 Dec 2026",
+      "desc": "Ananya Birla-promoted Svatantra Microfin's IPO was subscribed 2.45 times, with the qualified institutional buyers' portion receiving the highest subscription at 5.36 times",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Short selling should be easier and fully transparent: Sebi chief Pandey",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/short-selling-should-be-easier-and-fully-transparent-sebi-chief-pandey-126122300970_1.html",
+      "date": "Wed, 23 Dec 2026",
+      "desc": "Sebi is reviewing its securities lending and short-selling frameworks to deepen the cash market and improve price discovery, while also working on corporate bond market reforms",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Sebi's revised SME IPO norms to reshape listing choices, improve access",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html",
+      "date": "Wed, 23 Dec 2026",
+      "desc": "Sebi's revised SME IPO framework offers mid-sized issuers greater flexibility in choosing listing platforms, while easing trading norms to improve liquidity and investor participation",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Sebi bars 12 over alleged stock tips in algo guise, impounds \u20b947.59 crore",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/sebi-bars-12-over-alleged-stock-tips-in-algo-guise-impounds-47-59-crore-126122300923_1.html",
+      "date": "Wed, 23 Dec 2026",
+      "desc": "Sebi found prima facie that entities and individuals allegedly used algorithmic trading software as a guise to offer unregistered investment advice and assure returns",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
+      "title": "Knowledge Marine shares rise over 2% after \u20b9443 crore Paradip Port contract",
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/markets/news/knowledge-marine-shares-rise-over-2-after-443-crore-paradip-port-contract-126122300680_1.html",
+      "date": "Wed, 23 Dec 2026",
+      "desc": "Knowledge Marine shares rise for a fourth session after securing a \u20b9443 crore Paradip Port dredging contract, taking its dredging order book to \u20b9802 crore.",
+      "tags": [],
+      "is_portfolio": false
+    },
+    {
       "title": "Sanathan Textiles shares jump 4% to fresh high, up 47% YTD; here's why",
       "source": "Business Standard",
       "link": "https://www.business-standard.com/markets/news/sanathan-textiles-shares-jump-4-to-fresh-high-up-47-ytd-here-s-why-126122300650_1.html",
@@ -139,119 +195,65 @@
       "is_portfolio": false
     },
     {
-      "title": "Allied Blenders rises for 2nd day, up 4% on \u20b99 cr investment in subsidiary",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/allied-blenders-share-price-rises-for-2nd-day-up-4-on-9-cr-investment-in-subsidiary-126122300466_1.html",
-      "date": "Wed, 23 Dec 2026",
-      "desc": "Allied Blenders invested GBP 8,00,000 in its subsidiary, Allied Blenders and Distillers (Scotland) Ltd, through subscription to equity shares at par.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Emkay sees 15% upside in Nifty by December 2027, sets target at 29,500",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/emkay-sees-15-upside-in-nifty-by-december-2027-sets-target-at-29-500-126122300467_1.html",
-      "date": "Wed, 23 Dec 2026",
-      "desc": "Emkay said the combination of strong domestic fundamentals and a more balanced external risk environment presented an encouraging outlook for equities.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "SAT grants relief to Franklin Templeton, sets aside over \u20b9500 cr refund",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/companies/news/sat-franklin-templeton-sebi-refund-order-six-debt-schemes-penalty-126122300447_1.html",
-      "date": "Wed, 23 Dec 2026",
-      "desc": "The Securities Appellate Tribunal also reduced the penalty on Franklin Templeton AMC from \u20b95 crore to \u20b950 lakh in the case involving the winding up of six debt schemes in April 2020",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Gold faces a difficult year-end as hawkish Fed limits upside near $3,700",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/gold-faces-a-difficult-year-end-as-hawkish-fed-limits-upside-near-3-700-126122300451_1.html",
-      "date": "Wed, 23 Dec 2026",
-      "desc": "Kotak Neo's Kaynat Chainwala expects gold to remain volatile and range-bound through year-end, with key technical support at 121,430 and resistance at 128,550 for February futures.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Voda Idea down 4th month; Airtel tests 100-day EMA; what changed on charts?",
-      "source": "Business Standard",
-      "link": "https://www.business-standard.com/markets/news/voda-idea-down-4th-straight-month-bharti-airtel-tests-100-day-ema-what-changed-on-charts-126122300446_1.html",
-      "date": "Wed, 23 Dec 2026",
-      "desc": "Sudeep Shah of SBI Securities says Bharti Airtel has slipped below its 20- and 50-day EMAs; meanwhile, Tushar Mesta of Indiabulls Securities flags formation of 'Death Cross' on Voda Idea stock chart.",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Up 115% in 6 months! Multibagger stock CUPID jumps as promoter Aditya Kumar Halwasiya buys 9,20,000 fresh shares",
+      "title": "India's rooftop solar sector: Could subsidy and billing changes trigger a slowdown after March 2027? Bernstein explains",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/up-115-in-6-months-multibagger-stock-cupid-jumps-as-promoter-aditya-kumar-halwasiya-buys-9-20-000-fresh-shares-11798014575325.html",
+      "link": "https://www.livemint.com/market/stock-market-news/indias-rooftop-solar-sector-could-subsidy-and-billing-changes-trigger-a-slowdown-after-march-2027-bernstein-explains-11798033824073.html",
       "date": "Wed, 23 Dec 2026",
-      "desc": "Cupid shares rebounded 4% after promoter Aditya Kumar Halwasiya bought 9.2 lakh additional shares, raising his stake from 34.71% to 34.78%. The company\u2019s stock has surged 296% in 2026, following a 584",
+      "desc": "Bernstein warned that stricter subsidies, a shift from net metering to net billing, or battery-storage requirements could raise costs and lengthen payback periods for rooftop solar households after th",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Small-cap stock AGI Infra hits 20% lower circuit today, crashes 40% in two days | What's behind the plunge? Explained",
+      "title": "Sebi bars 12 entities, orders deposit of  \u20b947.59 crore over unregistered investment advice",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-agi-infra-hits-20-lower-circuit-today-crashes-40-in-two-days-whats-behind-the-plunge-explained-11798016164955.html",
+      "link": "https://www.livemint.com/market/sebi-bars-12-entities-orders-deposit-of-47-59-crore-over-unregistered-investment-advice-11798031772951.html",
       "date": "Wed, 23 Dec 2026",
-      "desc": "Small-cap stock AGI Infra Ltd plunged 20% on Wednesday, extending its losses to 40% over two trading sessions.",
+      "desc": "The regulator received 55 complaints alleging false profit assurances and promises to recover trading losses; its probe found  \u20b947.59 crore in credits across 18 bank accounts.",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Suzlon Energy shares rebound from 52-week low, but down 40% in 2026 | Should you buy the dip or wait for turnaround?",
+      "title": "SEBI bans Infinite Intelligence, Infinix Infotech, Winwealth Algos and 9 others, impounds  \u20b947.59 crore",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/suzlon-energy-shares-rebound-from-52-week-low-but-down-40-in-2026-should-you-buy-the-dip-or-wait-for-turnaround-11798014085856.html",
+      "link": "https://www.livemint.com/market/sebi-bans-infinite-intelligence-infinix-infotech-winwealth-algos-and-9-others-impounds-rs-47-59-crore-11798033960587.html",
       "date": "Wed, 23 Dec 2026",
-      "desc": "Suzlon Energy share price opened at  \u20b931 on NSE today, as compared to previous close of  \u20b931.02 on Tuesday and touched an intraday high of  \u20b931.86 on December 23.",
+      "desc": "SEBI bars 12 entities and individuals over alleged unregistered stock market advice disguised as trading software and orders impounding of  \u20b947.59 crore.",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Muthoot, Manappuram, IIFL Finance: Gold loan shares rally post yesterday's dip post FM Sitharaman's gold auction remarks",
+      "title": "Up 70%: AI stock frenzy puts Asia neck and neck with Americas for Wall Street\u2019s hedge-fund riches",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/muthoot-manappuram-iifl-finance-gold-loan-shares-rally-post-yesterdays-dip-post-fm-sitharamans-gold-auction-remarks-11798012684404.html",
+      "link": "https://www.livemint.com/market/up-70-per-cent-ai-stock-frenzy-puts-asia-neck-and-neck-with-the-americas-for-wall-street-s-hedge-fund-riches-11798032030414.html",
       "date": "Wed, 23 Dec 2026",
-      "desc": "Shares of Muthoot Finance, Manappuram Finance and IIFL Finance rebounded Wednesday after Finance Minister Nirmala Sitharaman urged lenders to give gold-loan borrowers time to repay before auctioning j",
+      "desc": "AI-driven trading is turning Asia into a Wall Street profit hub, with hedge-fund revenues projected to reach $18.8 billion this year.",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Indian Oil dividend 2026: Good news for IOC shareholders! PSU stock declares  \u20b93/share payout | Check record date",
+      "title": "Stock up 25550% in 5 years; Bonus share, interim dividend announced: What shareholders should know",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-good-news-for-ioc-shareholders-psu-stock-declares-rs-3-share-payout-check-record-date-11798013616827.html",
+      "link": "https://www.livemint.com/market/stock-market-news/stock-up-25550-in-5-years-bonus-share-interim-dividend-announced-what-shareholders-should-know-11798027409014.html",
       "date": "Wed, 23 Dec 2026",
-      "desc": "Indian Oil Corporation has declared an interim dividend of  \u20b93 per share for FY27, equal to 30% of its  \u20b910 face value. December 30, 2026, is the record date. Eligible shareholders will receive paymen",
+      "desc": "Shukra Medtech\u2019s board recommended a 1:1 bonus issue and declared an interim dividend of  \u20b90.50 per share for FY27. Both the bonus issue and a proposed increase in authorised share capital from  \u20b949 c",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Bank of Maharashtra shares recover 6% after cyber-attack scare. Can the PSU bank stock extend its 6-year winning streak?",
+      "title": "Nifty prediction for tomorrow, December 24: Bulls eye 26,000, but this crucial level could spoil the party; check levels",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/bank-of-maharashtra-shares-recover-6-after-cyber-attack-scare-can-the-psu-bank-stock-extend-its-6-year-winning-streak-11798013169264.html",
+      "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-24-bulls-eye-26000-but-this-crucial-level-could-spoil-the-party-check-levels-11798028682107.html",
       "date": "Wed, 23 Dec 2026",
-      "desc": "Bank of Maharashtra shares rose 6% on December 23, rebounding after recent losses. The stock has faced scrutiny following a reported cyberattack involving 1,113 unauthorised transactions across 57 ban",
+      "desc": "Nifty prediction for tomorrow, December 24: Nifty bulls are eyeing the 26,000 mark after a sharp recovery on Wednesday. But can the index clear the 25,550 hurdle, or will bears strike again?",
       "tags": [],
       "is_portfolio": false
     },
     {
-      "title": "Dividend stock alert! Last chance to buy shares for cash reward! Check record date, dividend amount, yield and history",
+      "title": "Chemical stock under  \u20b9200: Shalimar Paints denies ED raid rumours; multibagger stock soars 227% from 52-week low",
       "source": "Mint",
-      "link": "https://www.livemint.com/market/stock-market-news/dividend-stock-alert-last-day-to-buy-exim-routes-shares-today-check-record-date-dividend-amount-yield-and-history-11798011546151.html",
+      "link": "https://www.livemint.com/market/stock-market-news/chemical-stock-under-rs-200-shalimar-paints-denies-ed-raid-rumours-multibagger-stock-soars-227-from-52-week-low-11798027132485.html",
       "date": "Wed, 23 Dec 2026",
-      "desc": "Dividend stock: The dividend record date is December 24, 2026. Investors looking to receive the dividend must ensure they buy the shares before the ex-dividend date, subject to the applicable settleme",
-      "tags": [],
-      "is_portfolio": false
-    },
-    {
-      "title": "Waaree Energies: What\u2019s ailing the stock besides the dimming solar subsidy scheme?",
-      "source": "Mint",
-      "link": "https://www.livemint.com/market/mark-to-market/waaree-energies-solar-module-oversupply-11798009187259.html",
-      "date": "Wed, 23 Dec 2026",
-      "desc": "A pause in new PMSGMBY applications has hurt sentiment, but domestic oversupply, falling module prices and weak capacity utilization pose bigger challenges for Waaree.",
+      "desc": "Shalimar Paints denied social media claims of Enforcement Directorate raids, calling them false and baseless. Its subsidiaries secured tile export orders worth about \u20ac10.62 million and a  \u20b950.30 crore",
       "tags": [],
       "is_portfolio": false
     }
